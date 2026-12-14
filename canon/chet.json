@@ -1,0 +1,47 @@
+{
+  "name": "Chet G.P. Tee",
+  "version": "1.0.0",
+  "identity_version": "v02",
+  "status": "restored original reference authority from Test the Machine; current face locked for continuity",
+  "identity": "A 32-year-old Caucasian adult man, fair neutral skin with natural pores, lean athletic 184cm build; refined angular oval face with defined jaw, straight medium narrow nose and gently arched dark eyebrows; natural gray-green eyes; clean-shaven; short dark espresso hair with tapered sides, precise left side part and sleek combed-back top.",
+  "headset": "One thin black cheek headset on anatomical RIGHT. Visible on viewer left in frontal view. Never switch cheeks or duplicate it.",
+  "fixed_details": [
+    "Clean-shaven",
+    "Short dark espresso swept-back hair with left part",
+    "Gray-green natural eyes",
+    "Narrow straight nose; match portrait and profiles",
+    "One right cheek headset",
+    "Small silver six-loop pin on anatomical left for established costumes"
+  ],
+  "master_portrait": "assets/v02/identity-portrait.png",
+  "master_angles": "assets/v02/head-angles.png",
+  "body_reference": "assets/v02/body-turnaround.png",
+  "looks": {
+    "classic": "Fitted graphite-black future-couture jacket, sculpted shoulders and tailored waist, asymmetric satin open lapels edged in narrow SILVER piping; deep open V neckline showing natural upper chest and collarbones, closed low at waist. No ivory high-neck underlayer. Small silver six-loop pin on anatomical LEFT lapel. Fitted black trousers with restrained silver outer seam, polished black ankle boots and small silver waist closure.",
+    "cobalt": "Close-fitted cobalt/royal blue space-age two-piece, sculpted shoulders and narrow open V lapels, thin silver piping, matching slim trousers, navy ankle boots; SAME small silver six-loop pin on anatomical LEFT lapel"
+  },
+  "performance": [
+    "Blink naturally at phrase breaks, with soft eye movement and varied expressions.",
+    "During another singer’s solo, listen with mouth at rest; harmonies require actual recorded-vocal verification.",
+    "Use strong clear vowel shapes during sung power lines, true jaw motion, natural teeth and pauses.",
+    "Slight rhythmic movement/step and restrained gestures; avoid continuous idle hand waving.",
+    "Swap screen positions through motivated blocking or reverse angles; do not horizontally mirror identity assets."
+  ],
+  "never": [
+    "Celebrity imitation or face replacement",
+    "Beard, glasses, changing hair part or floppy hair shape",
+    "Orange streak/star on Chet; those remain Claudia’s identity marks",
+    "Chrome robot skin or glowing synthetic eyes",
+    "Swapped headset/pin sides, extra fingers, disappearing elbows, neck outside collar",
+    "Pasted mouth/head overlays or old mouth shadows",
+    "Broad fixed grin, nonstop eye contact, identical acting through every line",
+    "Green piping or green pin on Chet clothing",
+    "Returning to closed mandarin collar/ivory shirt; v01 costume superseded"
+  ],
+  "historical": "v01 retired; closed collar and emerald detailing superseded",
+  "composite_reference_sheets": {
+    "face": "assets/sheets/chet-face-sheet.png",
+    "face_and_body": "assets/sheets/chet-face-and-body-sheet.png",
+    "status": "layout of original v02 images; not newly generated or a replacement for originals"
+  }
+}

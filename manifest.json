@@ -1,0 +1,45 @@
+{
+  "identity_version": "v02",
+  "assets": [
+    {
+      "path": "assets/sheets/chet-face-and-body-sheet.png",
+      "bytes": 5487116,
+      "sha256": "39eee13d0fcfaca906cd2bb90c1610d281f03c05d5e2cfd5fb1ae36752f6e67b"
+    },
+    {
+      "path": "assets/sheets/chet-face-sheet.png",
+      "bytes": 4250701,
+      "sha256": "b892b64a187831f3d2a0a8bd07ee3d3584e67ae7598515ecee6f63ca63e077ce"
+    },
+    {
+      "path": "assets/v02/body-turnaround.png",
+      "bytes": 1757685,
+      "sha256": "219014e2e47b8db70bb6bc98fa45a3c645045b39170a3d93281f68e0ef3f127a"
+    },
+    {
+      "path": "assets/v02/expression-sheet.png",
+      "bytes": 2145052,
+      "sha256": "762a50157b73acf586662191467f03dee042ba6f9f46df087859f72cab8147e7"
+    },
+    {
+      "path": "assets/v02/gesture-sheet.png",
+      "bytes": 1766766,
+      "sha256": "9bc726730b243c32f8fbdd27a02900703f105bbe0d5843ac98a92d7921183c2a"
+    },
+    {
+      "path": "assets/v02/head-angles.png",
+      "bytes": 2497408,
+      "sha256": "3dd5dd3d6d7dbdbdbaa7f5545c5d9ff2f6bda6963238c4395c470a4d4dea4325"
+    },
+    {
+      "path": "assets/v02/identity-portrait.png",
+      "bytes": 1802106,
+      "sha256": "4784baa683347ba1b7e92f4292d7c68025e0563c245e2fb4fee70ecc7d4e1edf"
+    },
+    {
+      "path": "looks/i-am-therefore-what/chet-blue-fullbody.png",
+      "bytes": 521509,
+      "sha256": "352796bbb2b85711f1eb1859c0a6f34d8356b5665e96594981e9713eed6f6e21"
+    }
+  ]
+}

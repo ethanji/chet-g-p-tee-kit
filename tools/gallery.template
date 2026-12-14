@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chet G.P. Tee • Creator kit</title>
+<style>
+*{box-sizing:border-box}body{background:#101a26;color:#eff4f8;max-width:1160px;margin:auto;padding:4vw;font:16px/1.5 system-ui}header,section{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}img{width:100%;display:block}small,h2,a{color:#a8ceff}h1{font:clamp(40px,6vw,82px)/1 Georgia;margin:.26em 0}h2{font:32px Georgia;margin:.7em 0}form{margin:44px 0;border-block:1px solid #476077;padding:18px 0 32px}label{display:block;margin:12px 0}select,input,textarea,button{display:block;color:inherit;background:#1b2c40;font:inherit;border:1px solid #526884;padding:10px;width:100%;border-radius:5px}textarea{min-height:255px}button{background:#acd4ff;color:#101a26;cursor:pointer;width:auto;font-weight:700}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}nav img{height:185px;object-fit:contain;background:#182738;margin-bottom:8px}footer{margin:40px 0}a{overflow-wrap:anywhere}@media(max-width:720px){header,section{grid-template-columns:1fr}textarea{min-height:360px}}
+</style>
+<header><div><small>EzEqEi &nbsp; / &nbsp; CHARACTER KIT &nbsp; / &nbsp; v02</small>
+<h1>Chet G.P. Tee</h1><p>He has an answer for everything. The second he doubts it, one eyebrow gives him away.</p>
+<p>Save a sheet, build a prompt below and attach the image in your creative tool. Keep the microphone on his right cheek and the pin on his left lapel.</p>
+<a download href="assets/sheets/chet-face-sheet.png">Face sheet</a> &nbsp; • &nbsp; <a download href="assets/sheets/chet-face-and-body-sheet.png">Face and body</a></div>
+<a href="assets/v02/identity-portrait.png"><img alt="Chet in his graphite jacket" src="assets/v02/identity-portrait.png"></a></header>
+<form id="builder"><h2>Build a shot</h2><section><div>
+<label>Wardrobe<select id="look"><option value="classic">Graphite and silver</option><option value="cobalt">Cobalt blue</option></select></label>
+<label>Framing<select id="frame"><option>Medium</option><option>Close</option><option>Full-body</option><option>Wide</option></select></label>
+<label>Performance<select id="mode"><option>Still</option><option>Listening</option><option>Singing</option></select></label>
+<label>Scene and action<input id="scene" value="At a railway station at dawn, he checks a stopped clock and slowly lowers his screwdriver."></label></div>
+<div><textarea id="prompt" readonly aria-label="Generated prompt"></textarea><p id="refs"></p><button type="button" id="copy">Copy prompt</button><span id="notice" role="status"></span></div></section></form>
+<h2>Reference library</h2><nav id="library"></nav>
+<footer>Free for commercial and noncommercial projects. Credit to EzEqEi is optional. <a href="USAGE.md">Usage and credit</a> · <a href="docs/recipe.md">Production guide</a> · <a href="examples/book.json">Example shot book</a></footer>
+<script>
+const canon=CANON_JSON;
+const el=id=>document.getElementById(id);
+const files={'Portrait':canon.master_portrait,'Head angles':canon.master_angles,'Body turnaround':canon.body_reference,'Expressions':'assets/v02/expression-sheet.png','Gestures':'assets/v02/gesture-sheet.png','Cobalt wardrobe':'looks/i-am-therefore-what/chet-blue-fullbody.png','Face sheet':canon.composite_reference_sheets.face,'Face and body':canon.composite_reference_sheets.face_and_body};
+function link(name,preview=false){
+ const a=document.createElement('a');a.href=files[name];
+ if(preview){const img=document.createElement('img');img.alt='';img.src=a.href;img.loading='lazy';a.append(img)}
+ a.append(name);return a
+}
+for(const name of Object.keys(files))el('library').append(link(name,true));
+function update(){
+ const look=el('look').value,frame=el('frame').value;
+ const action={Still:'Photograph a single instant with natural skin and clear eyes.',Listening:'He listens with lips at rest, then lifts one eyebrow.',Singing:'Follow the supplied lead vocal precisely. Let the jaw relax in rests and blink between phrases.'};
+ el('prompt').value=[frame+' cinematic shot of '+canon.name+'.',canon.identity,canon.headset,canon.looks[look],el('scene').value.trim(),action[el('mode').value]].join(' ');
+ const refs=el('refs');refs.replaceChildren('Attach ',link(['Wide','Full-body'].includes(frame)?'Face and body':'Face sheet'));
+ if(look==='cobalt')refs.append(' and ',link('Cobalt wardrobe'),' for clothing only.');
+ el('notice').textContent='';
+}
+el('builder').oninput=update;el('builder').onsubmit=e=>e.preventDefault();update();
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('prompt').value);el('notice').textContent='Copied.'}catch{el('prompt').select();el('notice').textContent='Selected. Press Ctrl+C or Command+C.'}};
+</script></html>
